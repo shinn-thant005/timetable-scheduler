@@ -7,7 +7,7 @@ An automated university timetable scheduling system built with **Spring Boot**, 
 ## Screenshots
 
 ### 1. Landing Page & Overview
-![Landing Page](docs/screenshots/home.png)
+![Landing Page](docs/screenshots/home.jpg)
 *Overview of the platform, scheduling workflow, and built-in constraint guide.*
 
 ### 2. University Setup (Departments, Majors, Rooms & Periods)
