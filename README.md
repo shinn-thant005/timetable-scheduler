@@ -1,12 +1,10 @@
 # IntelliClass — University Timetable Scheduler
 
-An automated university timetable scheduling system built with **Spring Boot**, **React**, and **Timefold Solver**. Instead of spending days manually cross-checking teacher availability, room capacities, and overlapping classes on spreadsheets, IntelliClass models the scheduling problem as a constraint-satisfaction task and generates conflict-free schedules instantly, while still letting admins drag, swap, edit, and export timetables to PDF.
+An automated university timetable scheduling system built with **Spring Boot**, **React**, and **Timefold Solver**. Instead of spending days manually cross-checking teacher availability, room capacities, and overlapping classes in spreadsheets, IntelliClass models the scheduling problem as a constraint-satisfaction task and instantly generates conflict-free schedules, while still letting admins drag, swap, edit, and export timetables to PDF.
 
 ---
 
-## 📸 Screenshots
-
-> **Note:** Replace the image paths below with your actual screenshots once uploaded to a `docs/screenshots/` folder.
+## Screenshots
 
 ### 1. Landing Page & Overview
 ![Landing Page](docs/screenshots/home.png)
@@ -30,7 +28,7 @@ An automated university timetable scheduling system built with **Spring Boot**, 
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Automated Constraint-Based Scheduling:** Uses **Timefold Solver (v2.1.0)** to assign subjects, teachers, rooms, and class periods across the week without hard conflicts.
 - **Full Academic Modeling:** Organizes Departments, Majors, Subjects, Rooms, Sessions (academic terms/batches), and configurable daily Class Periods.
@@ -42,7 +40,7 @@ An automated university timetable scheduling system built with **Spring Boot**, 
 
 ---
 
-## 🏗️ How the System Works
+## How the System Works
 
 The application splits responsibilities cleanly between a **React (Vite)** frontend and a **Spring Boot** backend organized by domain:
 
@@ -54,7 +52,7 @@ The application splits responsibilities cleanly between a **React (Vite)** front
 
 ---
 
-## 🧠 Scheduling Constraints (Hard vs. Soft)
+## Scheduling Constraints (Hard vs. Soft)
 
 Timefold scores every possible timetable using a `HardSoftScore`:
 - **Hard Constraints** represent non-negotiable rules. A valid timetable must have **0 hard constraint violations** (a score of `0hard`).
@@ -97,7 +95,7 @@ When an admin manually swaps two slots (`TimetableSlotSwapRequestDTO`) or update
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 timetable-scheduler/
