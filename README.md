@@ -1,6 +1,6 @@
 # IntelliClass — University Timetable Scheduler
 
-An automated university timetable scheduling system built with **Spring Boot**, **React**, and **Timefold Solver**. Instead of spending days manually cross-checking teacher availability, room capacities, and overlapping classes on spreadsheets, IntelliClass models the scheduling problem as a constraint-satisfaction task and generates conflict-free schedules in seconds—while still letting admins drag, swap, edit, and export timetables to PDF.
+An automated university timetable scheduling system built with **Spring Boot**, **React**, and **Timefold Solver**. Instead of spending days manually cross-checking teacher availability, room capacities, and overlapping classes on spreadsheets, IntelliClass models the scheduling problem as a constraint-satisfaction task and generates conflict-free schedules instantly, while still letting admins drag, swap, edit, and export timetables to PDF.
 
 ---
 
