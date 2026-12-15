@@ -15,7 +15,11 @@ An automated university timetable scheduling system built with **Spring Boot**, 
 *Managing academic departments, majors, classroom capacities/types, and daily class periods.*
 
 ### 3. Teacher Management & Weekly Availability
-![Teacher Management](docs/screenshots/teachers.png)
+![Teacher Management-1](docs/screenshots/teacher-1.png)
+![Teacher Management-2](docs/screenshots/teacher-2.png)
+![Teacher Management-3](docs/screenshots/teacher-3.png)
+![Teacher Management-4](docs/screenshots/teacher-4.png)
+![Teacher Management-5](docs/screenshots/teacher-5.png)
 *Registering lecturers, assigning qualified subjects, uploading profile photos, and setting unavailable time slots.*
 
 ### 4. Timetable Generator & Interactive Schedule Grid
